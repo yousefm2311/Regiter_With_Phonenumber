@@ -1,21 +1,49 @@
-# regiterphonenumber
+# Register With Phone Number
 
-A new Flutter project.
+A Flutter authentication project focused on phone-number registration and verification UI flows.
+
+## Status
+
+Public learning project.
+
+## Features
+
+- Phone-number registration screen
+- Authentication workflow foundation
+- Mobile-first form UI
+- Existing screenshot included below
+
+## Tech Stack
+
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/Regiter_With_Phonenumber.git
+cd Regiter_With_Phonenumber
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Environment Variables
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+Create local configuration only when connecting to an auth provider.
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-![Screenshot (175)](https://user-images.githubusercontent.com/95827005/147597451-50fd8144-d3fd-4a7c-8dc9-04491b506f92.png)
+```env
+API_BASE_URL=
+FIREBASE_PROJECT_ID=
+```
 
-// **************************
+Never commit real OTP provider keys or production credentials.
 
-![Screenshot (174)](https://user-images.githubusercontent.com/95827005/147597452-73cc6fe8-78fc-4eaf-b820-dbcc3dd85306.png)
+## Screenshots
+
+![Registration screen](https://user-images.githubusercontent.com/95827005/147597451-50fd8144-d3fd-4a7c-8dc9-04491b506f92.png)
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
